@@ -95,6 +95,7 @@ main{min-width:0}.welcome{display:flex;justify-content:space-between;align-items
 </div>
 <script>
 <script src="./personality.js"></script>
+<script>
 const navs=[...document.querySelectorAll('.nav')],views=[...document.querySelectorAll('.view')];
 navs.forEach(n=>n.addEventListener('click',()=>{navs.forEach(x=>x.classList.toggle('active',x===n));views.forEach(v=>v.classList.toggle('active',v.id===n.dataset.view));}));
 function tick(){const d=new Date();document.getElementById('clock').textContent=d.toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'})+' · '+d.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'});}
